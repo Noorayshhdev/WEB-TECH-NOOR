@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum of Array</title>
+    <style>
+        body { font-family: Arial; padding: 30px; }
+        .box {
+            border: 2px solid #555;
+            padding: 20px;
+            border-radius: 8px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Sum of Numbers in an Array</h2>
+
+<div class="box" id="sumResult"></div>
+
+<script>
+    const arr = [10,20,30,40];
+    const sum = arr.reduce((a,b) => a + b, 0);
+
+    document.getElementById("sumResult").innerHTML =
+        `Array: ${arr}<br>Total Sum: ${sum}`;
+</script>
+
+</body>
+</html>

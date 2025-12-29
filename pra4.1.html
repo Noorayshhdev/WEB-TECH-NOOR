@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arrow Function</title>
+    <style>
+        body { font-family: Arial; padding: 30px; }
+    </style>
+</head>
+<body>
+
+<h2>Arrow Function Example</h2>
+
+<p id="result"></p>
+
+<script>
+    const isEven = num => num % 2 === 0;
+
+    document.getElementById("result").innerHTML =
+        `Is 10 even? → ${isEven(10)}<br>Is 7 even? → ${isEven(7)}`;
+</script>
+
+</body>
+</html>

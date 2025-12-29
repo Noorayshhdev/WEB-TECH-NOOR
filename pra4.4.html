@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Click Event</title>
+    <style>
+        body { font-family: Arial; padding: 30px; }
+        button {
+            padding: 8px 15px;
+            border: none;
+            background: #3498db;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Click Event Example</h2>
+
+<p id="para">This is the original paragraph text.</p>
+<button onclick="changeText()">Click Me</button>
+
+<script>
+    function changeText() {
+        document.getElementById("para").innerHTML =
+            "The paragraph text has been changed!";
+    }
+</script>
+
+</body>
+</html>

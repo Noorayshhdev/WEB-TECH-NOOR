@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Table Layout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        caption {
+            caption-side: top;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #34495e;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 12px;
+        }
+
+        th {
+            background-color: #eaf2ff;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .right {
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Table Based Layout</h1>
+
+    <table>
+        <caption>Student Information Table</caption>
+
+        <tr>
+            <th rowspan="2" class="center">Roll No</th>
+            <th rowspan="2" class="center">Name</th>
+            <th colspan="3" class="center">Subjects</th>
+        </tr>
+
+        <tr>
+            <th class="center">HTML</th>
+            <th class="center">CSS</th>
+            <th class="center">JavaScript</th>
+        </tr>
+
+        <tr>
+            <td class="center">101</td>
+            <td>Aysha</td>
+            <td class="center">85</td>
+            <td class="center">90</td>
+            <td class="center">88</td>
+        </tr>
+
+        <tr>
+            <td class="center">102</td>
+            <td>Rahul</td>
+            <td class="center">78</td>
+            <td class="center">82</td>
+            <td class="center">80</td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="right"><b>Total Students</b></td>
+            <td colspan="3" class="center"><b>2</b></td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>

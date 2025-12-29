@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Merge Arrays</title>
+    <style>
+        body { font-family: Arial; padding: 30px; }
+    </style>
+</head>
+<body>
+
+<h2>Merge Two Arrays</h2>
+
+<p id="mergeResult"></p>
+
+<script>
+    const a = [1,2,3];
+    const b = [4,5,6];
+    const merged = [...a, ...b];
+
+    document.getElementById("mergeResult").innerHTML =
+        `Array 1: ${a}<br>Array 2: ${b}<br>Merged: ${merged}`;
+</script>
+
+</body>
+</html>

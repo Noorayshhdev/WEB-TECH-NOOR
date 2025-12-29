@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Template Literal</title>
+    <style>
+        body { font-family: Arial; padding: 30px; }
+        pre {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Multiline String using Template Literals</h2>
+
+<pre id="message"></pre>
+
+<script>
+    const text = `
+Welcome to JavaScript
+This is a multiline message
+Created using template literals
+    `;
+
+    document.getElementById("message").textContent = text;
+</script>
+
+</body>
+</html>

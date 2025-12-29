@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Duplicates</title>
+    <style>
+        body { font-family: Arial; padding: 30px; }
+        .box {
+            border: 2px solid #444;
+            padding: 20px;
+            border-radius: 8px;
+            width: 350px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Remove Duplicate Values from Array</h2>
+
+<div class="box" id="output"></div>
+
+<script>
+    const array = [1,2,2,3,4,4,5];
+    const uniqueArray = [...new Set(array)];
+
+    document.getElementById("output").innerHTML =
+        `Original Array: ${array}<br>Unique Array: ${uniqueArray}`;
+</script>
+
+</body>
+</html>
